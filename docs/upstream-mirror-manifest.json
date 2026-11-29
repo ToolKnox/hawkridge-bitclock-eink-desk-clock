@@ -1,0 +1,1756 @@
+{
+ "kind": "github",
+ "repo": "https://github.com/goat-hill/bitclock",
+ "commit": "b8724d67491bfc6572bd560bab105ea6f20b4ee0",
+ "tree": "6466f353ab34d2eae655afc7a398c4d1775f601f",
+ "commit_date": "2026-09-26T22:43:09Z",
+ "files": [
+  {
+   "path": ".gitignore",
+   "bytes": 120,
+   "git_blob_sha": "15ff7d27ad6c50fcb143dec10a720eeabb213fcf",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2ac0c44d79347e12e1ea09ef493d03310ebe6aab6cd5ce26d59a1f865f7f4b42"
+  },
+  {
+   "path": ".gitmodules",
+   "bytes": 118,
+   "git_blob_sha": "d263695701540bb7b529fbf3d6671c65636da190",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f6dcbb955228457c27a0eef62c5d1b7c59eb7519227bfe3908e20a4645f70d04"
+  },
+  {
+   "path": ".pre-commit-config.yaml",
+   "bytes": 1164,
+   "git_blob_sha": "1c2f6bfd3f682f6e8d8615559fa992063f752a94",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0a9418406a95594f46f385aa9379febc9716687ad72ce33d90a489360f760a84"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 1082,
+   "git_blob_sha": "f397f0156448881f9a89ccf1e60898c6c7758277",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a9145cbecbbf06a1159a9d4ba4515c4ef03ab259e3b83ddeed57a168ee9c2e0e"
+  },
+  {
+   "path": "README.md",
+   "bytes": 1976,
+   "git_blob_sha": "6d8e958df89172aa285827d8245f1e446550ddd3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "11282b59570a25f2817e06892b061a6d0f1bfbe823f084e55e96d4e686f2f8eb"
+  },
+  {
+   "path": "bitclock-enclosure/README.md",
+   "bytes": 444,
+   "git_blob_sha": "510fbb056214c16f2407b3258aa98f265a2738ca",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "baf439d7443e54199c940046605aa8d4775dc94062c5626aa4cc93d43f603a0e"
+  },
+  {
+   "path": "bitclock-enclosure/v6.2/back.stl",
+   "bytes": 118784,
+   "git_blob_sha": "57cad7bf18661d060412c9d4f91e118dee0e09ab",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d86b40fa7f60ffed4ec82647582d6e1dcb610e984d382a2211b26c3742a9a4c9"
+  },
+  {
+   "path": "bitclock-enclosure/v6.2/front.stl",
+   "bytes": 255984,
+   "git_blob_sha": "880d7354edc2a4c454af7ebc83b49e1c52d14946",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "bd5fa1ef6f5eb35e313b60892f332d38168cc8afee0703a2905961aeaf097cf3"
+  },
+  {
+   "path": "bitclock-fw/README.md",
+   "bytes": 1801,
+   "git_blob_sha": "9558c04df8a535cd4e8651a299bfb20547e2b039",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "71d703341cd66ac6daee3edbfe28210ab56f7ef2c3e9fed87661427be72ee123"
+  },
+  {
+   "path": "bitclock-fw/main/CMakeLists.txt",
+   "bytes": 1624,
+   "git_blob_sha": "6c84e61959d88d2dbcf653b70a40351f6ad5e49e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b44ae333580817e63327641eb5e747c4f0a9e5cde58cef7a5f36042bae4dee73"
+  },
+  {
+   "path": "bitclock-fw/main/idf_component.yml",
+   "bytes": 559,
+   "git_blob_sha": "0f03a187b3f61ab23f12160f78e410eb3db62d06",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7b446de3903e4662660ee9d42c2e2540730eea9ea23914d829bd210309771894"
+  },
+  {
+   "path": "bitclock-fw/main/libs/aqi_alert.c",
+   "bytes": 1107,
+   "git_blob_sha": "02973155d6338edec223ba91e20506b0a9d5ed8a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b7903011f4282331b7820c7d77619e7b38de6c7f07765ba16996b48610593d47"
+  },
+  {
+   "path": "bitclock-fw/main/libs/aqi_alert.h",
+   "bytes": 470,
+   "git_blob_sha": "dbf2367741099009a8c29e095c5d436608c1b9bc",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "648d0808c7560dbba85725b5361a24ef0f9821da12a31bd3daee46c3eef3cbef"
+  },
+  {
+   "path": "bitclock-fw/main/libs/gatt.c",
+   "bytes": 25516,
+   "git_blob_sha": "80ad6617ab7385dd0a410701e81507112bc2a905",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7d0dba5f583812a20c3fe07d627b21d005bd428feb44bbadc5254ae0cb61ee0d"
+  },
+  {
+   "path": "bitclock-fw/main/libs/gatt.h",
+   "bytes": 1083,
+   "git_blob_sha": "73e6512bc2bda13be87193ed68732380cc8e0fcf",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e1edb4b8fee213a3ab4fe5552dc0a051a023d7343dff9922cb3c6baa182c9374"
+  },
+  {
+   "path": "bitclock-fw/main/libs/http_buffer.c",
+   "bytes": 87,
+   "git_blob_sha": "f9c2395ee29f07b3bab20b1e2c9d4f07896a9c3c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "90e542ea00951cc4108a63a06ffd4035b72bbca9b2eabbf74139a94fffc18f61"
+  },
+  {
+   "path": "bitclock-fw/main/libs/http_buffer.h",
+   "bytes": 228,
+   "git_blob_sha": "a38854806969c85401cae1fd565051149a28d2aa",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ce3f35d1c72e7169ab1b2eea2278a4f8714f60bc7e1e611fdcb3f8c22c1a6ba6"
+  },
+  {
+   "path": "bitclock-fw/main/libs/i2c.c",
+   "bytes": 650,
+   "git_blob_sha": "1ecd2acd64275fc2b687ae382d162b4b929d09f3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e315cea70a2509033f5ecb5814b5eb0d7b2ce1c0621face7ad2ea1dadb6a746f"
+  },
+  {
+   "path": "bitclock-fw/main/libs/i2c.h",
+   "bytes": 218,
+   "git_blob_sha": "46d58dff50f2a67ee04a11bcf18a7427468f5bf5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7b104ade7bb5979e5f856460ccb55e30e1ac9bb317da8750e72cee4a9da718c8"
+  },
+  {
+   "path": "bitclock-fw/main/libs/nvs.c",
+   "bytes": 4918,
+   "git_blob_sha": "d340ce8f2e133a79d04886bec055be3f8873ebd9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0afc83aa59a1888dfd4dfb2458939020516781908258dc438235027220faef60"
+  },
+  {
+   "path": "bitclock-fw/main/libs/nvs.h",
+   "bytes": 1257,
+   "git_blob_sha": "343748cbc976780f7a491ceae196ea0a0e18bc84",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3271269b851bf7e78a22c7df5cce4d8380224ab96da1955b960c852a28403134"
+  },
+  {
+   "path": "bitclock-fw/main/libs/ota.c",
+   "bytes": 4457,
+   "git_blob_sha": "b375e904f2c01ea5b26620b6c8c53e66d35b2f9d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fd2aa5d219ea5a4dd93024b807ffe1063933e5eaef04b0fbf19edfd87c819cf6"
+  },
+  {
+   "path": "bitclock-fw/main/libs/ota.h",
+   "bytes": 293,
+   "git_blob_sha": "e8b47d8797632259a8fce6882c10c7340bc44dcb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b32159841a1e7544d43e36a133bb093a12826326c471d79c1ba9ea73d5fe0601"
+  },
+  {
+   "path": "bitclock-fw/main/libs/sensirion_gas_index_algorithm.c",
+   "bytes": 24808,
+   "git_blob_sha": "92a2deb22090256c8347223cb21b5f237a1f556c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0d8e24d10831527e517d220097657232a873419d4b8eb981ea6e0a9884ab6831"
+  },
+  {
+   "path": "bitclock-fw/main/libs/sensirion_gas_index_algorithm.h",
+   "bytes": 13466,
+   "git_blob_sha": "4a1e26bfaf85bb552be338f0047ccec9e9b48218",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "abb1f8930ec25fe14820cbaa37c0fb6755c797e315317cc0053d76da8efb5340"
+  },
+  {
+   "path": "bitclock-fw/main/libs/sensor_utils.c",
+   "bytes": 678,
+   "git_blob_sha": "dbc28e93c758e81087e13ac8c634ee13dee402e1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9d5890c6793395d1a1ea1c56d8149e3e9011b5072ad0d6d90bee2e96295ac04f"
+  },
+  {
+   "path": "bitclock-fw/main/libs/sensor_utils.h",
+   "bytes": 123,
+   "git_blob_sha": "d73c8c9806f913afe919f9df7316cc42979ac00b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "426aa9974277755e61fcf9a1b6903a2fd3d960b5c4c07cbb5832d4dedb7dfcf5"
+  },
+  {
+   "path": "bitclock-fw/main/libs/weather_api.c",
+   "bytes": 12934,
+   "git_blob_sha": "9f50be61f79a148762d8d25eadb79fcd01fad657",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "040cdf059c98df0242384435e369280b56524d362bc2627b67a5fb6524b143dd"
+  },
+  {
+   "path": "bitclock-fw/main/libs/weather_api.h",
+   "bytes": 725,
+   "git_blob_sha": "8f8209208dd13b00ca0624343795b0c8d2d68529",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "79c95028d092c3339447a62d0fbee89cc2cdc97a5bd7c20718d0a8e80cc0199b"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/fonts/Overpass/OFL.txt",
+   "bytes": 4485,
+   "git_blob_sha": "7ee5782cc98e17e5ffb8a0aed242806641293394",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e728566f30355e1fe1605ed67688609456929eeb00431f08ff137566b48c5786"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/fonts/Overpass/Overpass-Bold.ttf",
+   "bytes": 170564,
+   "git_blob_sha": "0cd2fb10773db09816f9d1f0c683a3bc2e605f0f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f1705ddb50ce5624e2c921b15ae9b73d2e1a6347b28644d2bad3b601a30cdfd7"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/fonts/Overpass/Overpass-Medium.ttf",
+   "bytes": 170328,
+   "git_blob_sha": "815276fe23a8878d6d59b7c383c1e33002185417",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7e4a5378464486d6f1f34f1feebaccb337fc4e33858f4bc4cf065a6a24841a81"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/fonts/Overpass/Overpass-SemiBold.ttf",
+   "bytes": 170064,
+   "git_blob_sha": "b8faf9b99aae4945483f94d4b8e03f5c9c7696ff",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0a32c65c46fb926fcd81fe137b461ce14748c1b628051d680f33e3641eb0c9de"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/fonts/large_number.c",
+   "bytes": 20912,
+   "git_blob_sha": "57b29a5dda585caa4634256eea04c59c5fa8c024",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "154992b22c214e60307c9b7448c5efc512f155d79a71c35b2bfd577d7a0c2c88"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/fonts/large_number.sh",
+   "bytes": 169,
+   "git_blob_sha": "2bb0038e1856f71202f0e32aa9d590734206cdf5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ea7aad1d8232b142d26127c858fe4565979e61f662801ca7ea96c11348b42ede"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/fonts/medium_number.c",
+   "bytes": 14579,
+   "git_blob_sha": "0217cecd26c20668c0623d70fe3907c011224d2a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "07042b20610ee4010fb0e520f27f3d4d6ba45e7062715d9b5f1d20deeeb78ad6"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/fonts/medium_number.sh",
+   "bytes": 191,
+   "git_blob_sha": "e42dcb2a2160b5ff5b38e14031b049ecd6b31339",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "556a221eb793d73643f528a13dd36ea4223a6a94838c3940338744e84e3e78bc"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/fonts/package-lock.json",
+   "bytes": 2833,
+   "git_blob_sha": "cf693d53cd179c60a3738471ac7e3a59677d0c71",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "26bc7b31f93017183cca2c3fe352cabad6a28d1b93452a5d79d68b89aff1a993"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/fonts/package.json",
+   "bytes": 75,
+   "git_blob_sha": "969ccba86c59bc80fa81be05137bc49a4f9f2c78",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0efa8e6148d930844d37cfe76f1400d647c5b930d2cb074668abcf874d406899"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/fonts/sharp_display_font.c",
+   "bytes": 41855,
+   "git_blob_sha": "9a63de0c76b6f2ad5c2281baa8932ff7b1ed7717",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "45e385d75438f5fb61ab73482c039cce13ab72cf8a32bddf29b6d58ceaabaea7"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/fonts/sharp_display_font.sh",
+   "bytes": 246,
+   "git_blob_sha": "8418b5d603e52ad200f339bf61ade67eed9f88ad",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "488a8201c28402f5e65cc326bb55f1d2825359a07a66e5a45f848f5d887cb6d8"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/fonts/small_number.c",
+   "bytes": 8763,
+   "git_blob_sha": "90b92cbf1f6a1a5d67f06d5a23ec0eb0da76860a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "bc30174944ce4011ccccb3767f4b92e10cfb5d4a311965f1d5cd729b92d6aa54"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/fonts/small_number.sh",
+   "bytes": 192,
+   "git_blob_sha": "c5037f552a81bfc96b5164f14eb5734f469c2bf8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b0b51ffc25a88ea1778a584ee002b171bb2ca15d2f031917ae77ef8ad5a37b15"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/fonts/sublabel.c",
+   "bytes": 12083,
+   "git_blob_sha": "36cfb2e3b569b09c6e0f97f1d20868500be2c4ab",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "95f248a08b087908c4978a450fffef9fe3334c30f7cca8ca720053e573a3e872"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/fonts/sublabel.sh",
+   "bytes": 204,
+   "git_blob_sha": "43c7c27006efc097c9ee768b146e510b6985a5e5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "70dad4c32566bf357ce5efd906dc19075d40d85774342ae6f0eaffc0d9286a3f"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/img/README.md",
+   "bytes": 117,
+   "git_blob_sha": "df9714635aa9f53feff46ba023ae6cad6fceb59c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "21a2bd24eca4f413175bc197faaa11d8025331b22139950498e61fc33e198ddf"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/img/logo.c",
+   "bytes": 6805,
+   "git_blob_sha": "62cd2165f5c807925b284b6be89f76dffbf016ee",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b4f62ac665c7758002da953a86c80516b2dad8a482ec14573f65de36f5505409"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/img/logo.png",
+   "bytes": 678,
+   "git_blob_sha": "e1b3fd2044eff19e8101f31907d582f80bbd97ca",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a781a5b88ade1dcdd5e224082ed38ed5da4e16c82bf9d0e4e007afb1e1c90f9d"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/img/logo.sh",
+   "bytes": 125,
+   "git_blob_sha": "b0cb448e5e968375a73c30d7f57940538c77063c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c570b952e450feab86d143b96f1e65c23f44c039b5863470687d528d2425e5ac"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/img/material.sh",
+   "bytes": 1174,
+   "git_blob_sha": "0f259ca6df6edcad7f9962b03c6cffdbd7900e8c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3249b9e8572f221ad26b535023dac15de297f61a45ca62319b831412df5a1383"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/img/material_clear_night.c",
+   "bytes": 6149,
+   "git_blob_sha": "1bd2f15404e33b59e8f1bb45b41c96619900ce70",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d3ef8b9958a955ee14d98fcd17647c7e12846c7d67a747f75c420cb5f040c9a8"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/img/material_clear_night.png",
+   "bytes": 4834,
+   "git_blob_sha": "0c64fd84adfeeaef13f25a5abb274060a89a2acb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5c3d659bba804957a64fe3d7eb48b3cd8d631c5527c3af1473c4a73ed599c97f"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/img/material_cloud.c",
+   "bytes": 6107,
+   "git_blob_sha": "ea100c454127d1d4ea64f8b74ccd040a38180d85",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f1464ece39a43de0ed92f6796cdd9b15941d8dec4f9aaa2893f83950c3bc76c6"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/img/material_cloud.png",
+   "bytes": 4492,
+   "git_blob_sha": "03bd580e5dcd5b0883b0be5a865ba7a4ae3af3fa",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b460ff30a395f1e4d9925a675c999cac8912a4c1924fdd70e25c5701d05cbebe"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/img/material_foggy.c",
+   "bytes": 6107,
+   "git_blob_sha": "1c52a34040f78883944d8b0c2be56111e3f53dc8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "86cf5837328e53cb135eef404050359762da868b8a5ebf2ab3a87098808900d8"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/img/material_foggy.png",
+   "bytes": 4526,
+   "git_blob_sha": "7fb126f9742111acd88b3242cf2601932f77ed23",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6cab45c66f22c1c52ed795a85fb0adf3ed37df3d84c46912f8eb7681827dbb4e"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/img/material_mode_fan.c",
+   "bytes": 1134,
+   "git_blob_sha": "8f3309f715f5745d6e78039e94a065221ec48bfd",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fc62931a21dc27b840861cb7f4ddf59a49e37a8228a8422275b43620a7237298"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/img/material_mode_fan.png",
+   "bytes": 216,
+   "git_blob_sha": "c875552f9b2dae4aba9b686d4faa38a76d439c07",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "07cbbddac4c2441b782ed6e727ac66c7457ac26471cbebf740514485ea8e346c"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/img/material_mode_fan.sh",
+   "bytes": 138,
+   "git_blob_sha": "2cde3b89477aef8bb9dfcf7f75a9c93713a6f3bb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d0cf9e21fd07fbb2a4dd64a4c8d9efa709b277c3ca784d3d8b1bc3d4558852b5"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/img/material_partly_cloudy_day.c",
+   "bytes": 12279,
+   "git_blob_sha": "269aad52b26145b01ac2b03a62ed71179cf8aa58",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "892f0766831e72d9291f7b7005f36d489e8e41b3f233cfb41e12345674d7cab5"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/img/material_partly_cloudy_day.png",
+   "bytes": 4684,
+   "git_blob_sha": "40c19f5da2c453fd13572edc65c7e83bf7a8ca71",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9a1b7b5dcc717e23869cf9b3c47f196f88d903d5695a103c0bff3bc300b5f9c2"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/img/material_partly_cloudy_night.c",
+   "bytes": 12293,
+   "git_blob_sha": "0517aae46f3a34fb5c9ba7a5bc2b4faabf1012b9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e58098c351213c69a7f5cc670dac0256200c68c25d0c1ec51e3b95952a5a3c73"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/img/material_partly_cloudy_night.png",
+   "bytes": 4892,
+   "git_blob_sha": "1063bc1c7ff81b971f941ac8c01b4f5c2b4da152",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "38fc6ce15f26b05090ea561918041e885f5192b9eeaef782c27e000a92dd4e3c"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/img/material_rainy.c",
+   "bytes": 6107,
+   "git_blob_sha": "a8dad35133ab2cc35fb7fe7435c641d9a0bdc9b0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "889def450941ef037a17e9f5759af5b16c78b2ac3f60263ffeb8d4c7e1be71f5"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/img/material_rainy.png",
+   "bytes": 4605,
+   "git_blob_sha": "06fcfbf5db7dbd9aa2b8ddddb45976eca1f4cfa9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a18cf80046abb64f8dc9ef12f2b6526e235a11ee3cc39985358c3b7bb78a1b27"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/img/material_snowy.c",
+   "bytes": 11499,
+   "git_blob_sha": "c6119fc0bde494e2dc514e883d4b8be6d99c36c3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6ee2b33979734ffa20364dc7d51c1ec58cb90cf3d13ca27dcd7b93389b4a987f"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/img/material_snowy.png",
+   "bytes": 4543,
+   "git_blob_sha": "f8ab7549ffda29da1fd76282c04c12dea92dc7d9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f4dbcc145296cf342be52ebcb828f478dd77c222fdc505f6acdfacc668646122"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/img/material_sunny.c",
+   "bytes": 6107,
+   "git_blob_sha": "9ad9cca6ecb16a9f9e4c6d9054a91ab86df5580c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7f1f0e227c1e777a5167865747b1833b9e5f37ffd5acb44213968d4c681d4a8b"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/img/material_sunny.png",
+   "bytes": 4628,
+   "git_blob_sha": "bd60e35ca73d3a4b64289467db34f8d7a90fccfb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fbf61e7e78084b83c27de2ce43d8f53b895d4070860b050fbef73f9421fa62c5"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/img/material_thunderstorm.c",
+   "bytes": 11548,
+   "git_blob_sha": "cdd8b02c554942e5ffa077ed1af4a49e305adec4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "acd03c760ef11f96441240070da160f7eae760436ba3d0b23c5b5ed249ad7e79"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/img/material_thunderstorm.png",
+   "bytes": 4600,
+   "git_blob_sha": "df71db4556ae9f3716d10d86250247ad052bb621",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7dd91f8bb11e1e5c7794214d8fbdbcf037fa10ba101b58e1ce63fe819bb12f1f"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/img/requirements.in",
+   "bytes": 19,
+   "git_blob_sha": "7b3f5607030fb9c51e534b0dc456297c9df068e5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a77601205a5dc06ac65b408712960b0dcac72e358d900c4e54f5d4d9b49d4ee8"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/img/requirements.txt",
+   "bytes": 280,
+   "git_blob_sha": "6f8e3694a07e66dfe4daa326bdfecc63b3c773d5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "435251f479d64789fc927d2cb209ba6e1c480db1dabc31439ef9c00b3f47c84d"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/lv_conf.h",
+   "bytes": 32254,
+   "git_blob_sha": "f46e1a281889fa8b310377b18a7b8c567f1299f8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3d8cfc0fd83cc4f6b48b6c261bbd087236660f0327607b75f09430b56ed0a282"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/lv_helper.c",
+   "bytes": 1689,
+   "git_blob_sha": "3a3f65d3e10925636cbf541178f28c81902a7c24",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e4ed9b86737f7c27d3948aea91da025ad8eeea2a3d826a6ce67e5ce4bd6b9eb0"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/lv_helper.h",
+   "bytes": 550,
+   "git_blob_sha": "bd24c61c05346a0fd38527a922406b67c966fe22",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5a28c21aa6fd8d820e57c7c6475f4f4fefe456582678fdabf639dae44b3cb3e7"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/styles.c",
+   "bytes": 722,
+   "git_blob_sha": "c749e34eea5e2cd116ede1fc90ed3accd86a14f7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "002bc1b3aefe1808d6fc71621318d72f0225f93df85bf28a3c043a2e7cc9fe3e"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/styles.h",
+   "bytes": 173,
+   "git_blob_sha": "5a300887053c099d0b12b7da7a4f3e89f535fdb7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2458ca37aa892d6e18fcdf4f0252c10a93251fb681e54d4c793d08b36d05c9b6"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/utils.c",
+   "bytes": 617,
+   "git_blob_sha": "41e85e75dbde440148602f1b5acc9d9ccec1b879",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "985cfec333062ac504d94b7a1915a2b405992501b3022a79d9edae05be95125d"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/utils.h",
+   "bytes": 213,
+   "git_blob_sha": "7093a34f00a7a310dc588b588d1904e8b2cf5aac",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0cc37ee5075efc2b40c5414f840ad0a70d566cf714fd15fa58d2bc899f7e5d78"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/views/aqi_alert.c",
+   "bytes": 1844,
+   "git_blob_sha": "7a9acaf8d0fed5c1dac2ee30de6d67a58e0ea886",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e2d752fa80cd47bd8712b47bf86d8e578d598639e0bdf01a833ca461916ceea3"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/views/aqi_alert.h",
+   "bytes": 312,
+   "git_blob_sha": "08113ec5666a5ee4125191a91056d13e74f927ec",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "32168439c56702c7721908261096ca9e10030ce7a77a6a207e6ddb5a98822029"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/views/aqi_grid.c",
+   "bytes": 3181,
+   "git_blob_sha": "379c054d17cdee99dbdca708fbe2392119cf5653",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "aaf9b09e267e965fe17ce33b56e3e0d73ba94a44f0bfde5037b38d36fe6fbd0e"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/views/aqi_grid.h",
+   "bytes": 353,
+   "git_blob_sha": "f13a222d1aeae4c64c3542a388ed0ae7a9608bf8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c955a566184f3fd9c8debfd8229e05470795fb5d10416a404989397a026351d6"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/views/clock.c",
+   "bytes": 1897,
+   "git_blob_sha": "e329edfd93c946f33f074c3fb3f5a238585b8412",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "84a768b71ddadf7836a7c608cecb89a6648bf06cbf873636479882b1141c550a"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/views/clock.h",
+   "bytes": 299,
+   "git_blob_sha": "7f7f16e9a8e762b393de9c175e93524ea86fe4b5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6f75ed70357b33d879291f79a8da287139ac9656b7c185677ba05d83ffb597b9"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/views/logo.c",
+   "bytes": 347,
+   "git_blob_sha": "e1d9506bb82bec1e4b560dd42340044cf9635fae",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b7c1a8b6f182d77ca978a7cd84a8a793cacfbb3e74884d34decd9c32fec3a50e"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/views/logo.h",
+   "bytes": 60,
+   "git_blob_sha": "9b079b679a68593a26addfc01b9863e7dd028cb6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3853cbfdf6954861bb441c7a99da092109c9f3937dfc876d5d385f8d9d3c6265"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/views/passkey.c",
+   "bytes": 999,
+   "git_blob_sha": "45a9df69cc100e25e1635d053d502f12ab6da4c2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "32c57b8cbebc20d5d6ee973ab185bb6194a6e5a00d885b1c040aef1a45c0a4b2"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/views/passkey.h",
+   "bytes": 279,
+   "git_blob_sha": "5e7d6faf198508a571d4cbfa98730526632dc091",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "94a18ac58e48a1fc4becf74515f59ff202ee9f212f322d1e4651725bc6b4fb4e"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/views/weather.c",
+   "bytes": 3380,
+   "git_blob_sha": "41a69b4f99a8436978dd030500bcc240f2332a6f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "99695fe78f3e4ffbf2f8223bf802c824ba25273502a8a7f5e79237a4c8629406"
+  },
+  {
+   "path": "bitclock-fw/main/lvgl/views/weather.h",
+   "bytes": 354,
+   "git_blob_sha": "7cf2c3aafbdb833cee10d204d793a4ecb6e75cd6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "61f234d17e8d3dbb7bea4a0dce00e00bf70d4b52b1ade9acc9fa18c3249ec166"
+  },
+  {
+   "path": "bitclock-fw/main/main.c",
+   "bytes": 5234,
+   "git_blob_sha": "052c035de2b01de4ac27dd353173405c0dc1438d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "df1adbf71f93807006eb2e5101c4a0eeea3806347f54a85eb8fc03c97ffc43bb"
+  },
+  {
+   "path": "bitclock-fw/main/pins.h",
+   "bytes": 1814,
+   "git_blob_sha": "13aa782626de197f04a5b24609a22bc6b341a96d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1e021789eed6f6dc5183c25d42361d5e13fb2659e39a83e889dc0b0a28b882cb"
+  },
+  {
+   "path": "bitclock-fw/main/tasks/ble.c",
+   "bytes": 15529,
+   "git_blob_sha": "e592962cde5266a26576efafbf0f15441b19c6ad",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0732d926ad02744bf803eea1f6b3b24f38fbbf98f6fe5e90c14cb71d35da93ac"
+  },
+  {
+   "path": "bitclock-fw/main/tasks/ble.h",
+   "bytes": 521,
+   "git_blob_sha": "3ace8d18ee43a92f35321f96b466db9ce5cea2bd",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f79e16faeaa4e06a7fa8ab87280c1f04aaf8402dc8f6b429f1d647b24d85a802"
+  },
+  {
+   "path": "bitclock-fw/main/tasks/eink_display.c",
+   "bytes": 19058,
+   "git_blob_sha": "a5ec9deb3a869b8a6a62adc677f3d88922a6c8f9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8cd3fdeec9736ea9e61cf277567aa5ac1d5390f2d4649cbc5b6259e8549c2eb8"
+  },
+  {
+   "path": "bitclock-fw/main/tasks/eink_display.h",
+   "bytes": 260,
+   "git_blob_sha": "d7e2077b1bbd8a20fb0edf9248d9aff25f14bc34",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "83678714a44fbcdd9fcf4b1560b299aa4569c9d6b3c0c88cd7b43d21a056ccd6"
+  },
+  {
+   "path": "bitclock-fw/main/tasks/led.c",
+   "bytes": 614,
+   "git_blob_sha": "ff078214c3ebf7c555379c484f1100e9d4b93846",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7a9fe754505d1a720738eab3d8444ed51de7378a1227542b3200193e5a3f0ede"
+  },
+  {
+   "path": "bitclock-fw/main/tasks/led.h",
+   "bytes": 267,
+   "git_blob_sha": "b3498c7b21ab8ffbaa543d27ab6c869cd46f566d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c2f8df2b0a22ef824a4c4e7dcaadd4655501e82335e633dee22e016575bcf48a"
+  },
+  {
+   "path": "bitclock-fw/main/tasks/scd4x.c",
+   "bytes": 4308,
+   "git_blob_sha": "e950d8ce8db0752f0c5ded99d26c453b4272b846",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9dd2344755efd759bfae44e28fca6f3876b75e64795b4164689a29a703efecd5"
+  },
+  {
+   "path": "bitclock-fw/main/tasks/scd4x.h",
+   "bytes": 278,
+   "git_blob_sha": "aef4b044b70d5cfbe4c6487d295df3777d6f4ae3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b556c82eba33aeb22ff136ec7de174b016eaa11290a3107956d3cb4a09a3332a"
+  },
+  {
+   "path": "bitclock-fw/main/tasks/sgp4x.c",
+   "bytes": 7230,
+   "git_blob_sha": "93a4afbf73bc99042842dda27792bf400f39e458",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d1d81f3a20392b1d201cebce2e18c3fe549622ea351f09cf7201c52fb74dc5ab"
+  },
+  {
+   "path": "bitclock-fw/main/tasks/sgp4x.h",
+   "bytes": 419,
+   "git_blob_sha": "a3e1439356e41e1e4e9ba72808b6972f0b06819e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ef9b7543ad4275919c855c4734d08d0236d9e99d39ad1e3aeddd21046f4747e0"
+  },
+  {
+   "path": "bitclock-fw/main/tasks/sharp_display.c",
+   "bytes": 7286,
+   "git_blob_sha": "5a139b6ff8fcb31f79bff99015decd1df6a3e641",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0b6dcc005f5a06c46224cc44d15270b9894492770007d4cac2d64e5d290898e8"
+  },
+  {
+   "path": "bitclock-fw/main/tasks/sharp_display.h",
+   "bytes": 283,
+   "git_blob_sha": "f946d87ecc8bba9a91996a6b7d77adbb83f6b334",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "bb3010bbee5f336c39b3fc0e712fcf94109f446a133c8f7551c6a1bf0e8f1cee"
+  },
+  {
+   "path": "bitclock-fw/main/tasks/sht4x.c",
+   "bytes": 7357,
+   "git_blob_sha": "17cc432cd46e1d8be8c186d4ecbaf697d79a921b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9ba70b7e6d5e9ca609c706106597288dc0a3ef3c74798cc5ba17fc01e1da473f"
+  },
+  {
+   "path": "bitclock-fw/main/tasks/sht4x.h",
+   "bytes": 321,
+   "git_blob_sha": "43ddceb121f7ca6d104a9d861eea36f2914f5e0a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e409c8d677927d8d1225b261a9035f5ce2791bf0b29335c4ee9d3060bdd110d4"
+  },
+  {
+   "path": "bitclock-fw/main/tasks/tasks.c",
+   "bytes": 498,
+   "git_blob_sha": "f249fc3f3caab8e077ff9d24fddc5c9430514eac",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "136f9d0e8a32a3455e46a2a865892d8e5635fefb1e14d3191bc2ee9476bfceb9"
+  },
+  {
+   "path": "bitclock-fw/main/tasks/tasks.h",
+   "bytes": 1292,
+   "git_blob_sha": "a35c6a9a49c978ba04c54bd4b358b32b59694df5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8e2c1cc2c06de6cd425f381c3d8b97deddf9a9cbb931ac3f0b59b67dcfcb3c04"
+  },
+  {
+   "path": "bitclock-fw/main/tasks/weather.c",
+   "bytes": 1769,
+   "git_blob_sha": "af727c5d9b01fe54a5dbbdbf5c398500ac8fcf64",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "077d419f747b85d8ba25eeff8a6474f71c96e0951fa882c0b0278717e559c2e2"
+  },
+  {
+   "path": "bitclock-fw/main/tasks/weather.h",
+   "bytes": 421,
+   "git_blob_sha": "cca91f904b5e23981d6fed809b60a06dccbf2f7d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e1832f3dc3a89c25604723e4351340984ef4d9901b92c37bae2236f91d5b630a"
+  },
+  {
+   "path": "bitclock-fw/main/tasks/wifi.c",
+   "bytes": 5626,
+   "git_blob_sha": "0040d8c4dd15db40984595197fecad8c55450c39",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6d024531ef7b604558533bf76fd06094e1434148fd5b308d239406b54cb1da0e"
+  },
+  {
+   "path": "bitclock-fw/main/tasks/wifi.h",
+   "bytes": 566,
+   "git_blob_sha": "9b1016bd45352a0ced5abcfc907ab9e0259b21d3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3d6195ad260f98d44440badb0ea28d095d2836d95a671c033fa883f1fd00822c"
+  },
+  {
+   "path": "bitclock-fw/partitions-esp32c3-4M.csv",
+   "bytes": 190,
+   "git_blob_sha": "82d5e22362d83c75e1ddc95ddd7cb095e84d344c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "99c08df0b82da842e4ce918f7c9c9161fbe4ba5d782ac02beb00a29f9b383670"
+  },
+  {
+   "path": "bitclock-fw/partitions-esp32s3-8M.csv",
+   "bytes": 330,
+   "git_blob_sha": "b83373f6ac26a85aa6977aed96f207c3c1c78600",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "09bbf4fa7fd15744f1760e7effd8a01874a562453f5e3fbec620c3aa8ad8eb25"
+  },
+  {
+   "path": "bitclock-fw/sdkconfig.defaults",
+   "bytes": 681,
+   "git_blob_sha": "2494202d94dfab670d9b5a6de471dfd39d2d7060",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "42a1349292be82ace4b4df64b67c84aefd5707800c893497e4e9b593e17e8ebc"
+  },
+  {
+   "path": "bitclock-fw/target-rev1-esp32c3/CMakeLists.txt",
+   "bytes": 436,
+   "git_blob_sha": "1aa82739e2c7b5ac7eb432bddf8d7f32549aae6c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "626b00042b1ef1a6459fa221b987ec4cd3452b4da7d5542d082acba850ecedda"
+  },
+  {
+   "path": "bitclock-fw/target-rev1-esp32c3/dependencies.lock",
+   "bytes": 419,
+   "git_blob_sha": "dfbf729de1bfff588610c40ed572f4b178390a43",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "596dc9b120c3c042221341d63d022474844e37da3a3e200d98700164998746d0"
+  },
+  {
+   "path": "bitclock-fw/target-rev1-esp32c3/sdkconfig",
+   "bytes": 73508,
+   "git_blob_sha": "8f1c0fbaff759708df60bba7925ade1b9fe5b64d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d30c6cafdf777c1e680b61ac9871c29fcf708fcacb09407dbff649ca402dc769"
+  },
+  {
+   "path": "bitclock-fw/target-rev2-esp32s3/.vscode/c_cpp_properties.json",
+   "bytes": 896,
+   "git_blob_sha": "d1bfd9014eabf921dbc1a4f97c740741b4801d8d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "64fa0b020e002efaa303a210b7ee811030ad5ae8987fc3978559e1bfecd7d9b6"
+  },
+  {
+   "path": "bitclock-fw/target-rev2-esp32s3/.vscode/launch.json",
+   "bytes": 960,
+   "git_blob_sha": "5a16f7d5ef127848fda873554775af6fd1e6f2c5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6068ede446542a732b3191ec96448ccef2bbd9b9d2967695a02f1cf3bde66366"
+  },
+  {
+   "path": "bitclock-fw/target-rev2-esp32s3/.vscode/settings.json",
+   "bytes": 284,
+   "git_blob_sha": "35afd6cb7aa0137b79b7a9801bf7c11dae34c8b6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3d0440cd9c12f05f8267124b29bdf92d9c2971f7104c2ad8519eb8a1b61c9cb8"
+  },
+  {
+   "path": "bitclock-fw/target-rev2-esp32s3/CMakeLists.txt",
+   "bytes": 436,
+   "git_blob_sha": "dd2c4701d3a3aa4dca500499334883a50788ad30",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "18ef61eeb1e5fb4feb78e180a82f68b8c2d0703063e6f0c398611f4ecd05e80c"
+  },
+  {
+   "path": "bitclock-fw/target-rev2-esp32s3/dependencies.lock",
+   "bytes": 206,
+   "git_blob_sha": "b32b7db4c7112a12d6a79b0058a8644d09ee8e7d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2bb76ce933a1d4cae40116249483c4fb3a6a2dbcfeed29c976890f504135168f"
+  },
+  {
+   "path": "bitclock-fw/target-rev2-esp32s3/sdkconfig",
+   "bytes": 88465,
+   "git_blob_sha": "4840127400a5ce99830b33958be8877a5d44a09a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3ea5995e3eac1296c16ceaf76fc9a2fb2943a9a120a86ba8f6864b707c7723b6"
+  },
+  {
+   "path": "bitclock-fw/target-seeed-esp32s3/CMakeLists.txt",
+   "bytes": 436,
+   "git_blob_sha": "2adffb6bc643953178dd11483953a32c5df397f3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "41344bef622c7f9ccc42b5cef4138cbae0a4bd333172eae2ebb836a656a7fdf3"
+  },
+  {
+   "path": "bitclock-fw/target-seeed-esp32s3/dependencies.lock",
+   "bytes": 204,
+   "git_blob_sha": "8f9e9aad293362a81b9123775dc645a1ac4496e8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7a5852dbf48ae214dc8dedabca145ba4b1ad9cf22981c63873bb16c57a6446fd"
+  },
+  {
+   "path": "bitclock-fw/target-seeed-esp32s3/sdkconfig",
+   "bytes": 81315,
+   "git_blob_sha": "4722ff7dc8bafe2d476c7a234d617d7ee3264663",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d825da8b6aa79889bfc6bab1cd3a9309fe92a965973df7218472df4dcc598060"
+  },
+  {
+   "path": "bitclock-pcb/README.md",
+   "bytes": 802,
+   "git_blob_sha": "bd054e5a48fad8f30002463fa4d725e81652607b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "579f7f6539d030878a7707b4af4aca707bdeac418fe8c175222ba973eb83c36c"
+  },
+  {
+   "path": "bitclock-pcb/rev3a/kicad/canary.kicad_pcb",
+   "bytes": 1144260,
+   "git_blob_sha": "61e6b0356bf9af3f6561972d460d703b1ca42ffc",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "bb638836a5e3e29d60684b037b9363a608ed58e5421af5dcc5e9c82f5bfe4ece"
+  },
+  {
+   "path": "bitclock-pcb/rev3a/kicad/canary.kicad_sch",
+   "bytes": 134792,
+   "git_blob_sha": "5f5d9f1abe1b5db4b98483ce1d2bfc6f972ca155",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "307387f5bff5e7dafcff3172a7898dfd6453be4b93d5052e7152f5df45aad807"
+  },
+  {
+   "path": "bitclock-pcb/rev3a/kicad/display_port.kicad_sch",
+   "bytes": 75964,
+   "git_blob_sha": "fc921943f36f0d9f4ec01ee189d52b2f36716bd6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "417b9e3adf5785f4e3a2a5e9e201c5dd2a6c8ba251c0b391ac803c2c703d9425"
+  },
+  {
+   "path": "bitclock-pcb/rev3a/kicad/sensors.kicad_sch",
+   "bytes": 71318,
+   "git_blob_sha": "1f30e25075a0c590142d9e3b5b9a6558f2742495",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ab8b5e560df79c33b87bb434c0bc8c2c3b65687eff9d3dff29900a3091b979bd"
+  },
+  {
+   "path": "bitclock-pcb/rev3a/kicad/usb.kicad_sch",
+   "bytes": 75299,
+   "git_blob_sha": "925a88ee5f179983dc219cc7bbe1267b8e108dbd",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f11da4cb7245292184c119f69fcab1742a0db0145bc46ad2718a64ee6a7a9881"
+  },
+  {
+   "path": "bitclock-pcb/rev3a/order/bom-jlcpcb.csv",
+   "bytes": 1313,
+   "git_blob_sha": "b4ade344e2d18df669c2f1baf397a5c729274607",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "11f22c0a2dbc276b6c1f9b055695442690655316469ca12167cf9f4da69c9a0f"
+  },
+  {
+   "path": "bitclock-pcb/rev3a/order/bom.csv",
+   "bytes": 2626,
+   "git_blob_sha": "def8ea08f62822b6b717aa38390cb9d38f0026de",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9e06c053b16e3834c93dae510c9fab8de9d8e7bff9f91bd4c33f3360988f2d73"
+  },
+  {
+   "path": "bitclock-pcb/rev3a/order/canary-B_Cu.gbl",
+   "bytes": 95775,
+   "git_blob_sha": "70c0433f84106fa72e166ccadb19c1816ffe2027",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "303f444828428487f925618e2167405542565de29189c7fa3f013b114de726cd"
+  },
+  {
+   "path": "bitclock-pcb/rev3a/order/canary-B_Mask.gbs",
+   "bytes": 1271,
+   "git_blob_sha": "d28f56a602bc7495a661bc6356d7a5bf56a299b1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8477c69dcec54419d520ea328cafd5de95181aa2719f7ce2b67dce7e07bb0d12"
+  },
+  {
+   "path": "bitclock-pcb/rev3a/order/canary-B_Paste.gbp",
+   "bytes": 495,
+   "git_blob_sha": "83e3ed170470060899f69bcddd939a0ec45561ac",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "96b1f70fecd975afb0a2da411b5f990e6781a9fc56a06624fc8fe7ab7e08be87"
+  },
+  {
+   "path": "bitclock-pcb/rev3a/order/canary-B_Silkscreen.gbo",
+   "bytes": 5226,
+   "git_blob_sha": "901c49b19e5ca63675bbf142854160f7e07085f2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "eb704f211aca98fb2353adc6346a3c4fd04c5e199128e047ae418ee9b57978af"
+  },
+  {
+   "path": "bitclock-pcb/rev3a/order/canary-Edge_Cuts.gm1",
+   "bytes": 2703,
+   "git_blob_sha": "34506522e4c755c5d7b7df9ca9c61ed4d6c36685",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "32f470321cc4180b25fd62ef9728778cf0d8029e7db5ffc980d730cbfdb9fe4d"
+  },
+  {
+   "path": "bitclock-pcb/rev3a/order/canary-F_Cu.gtl",
+   "bytes": 235828,
+   "git_blob_sha": "5494ad514cfef0ef28d41b17e5986c1a2e317484",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5346bb782dcb09562109efb865b0bc6c3d69b12d67d71948ff5b765ea89339fb"
+  },
+  {
+   "path": "bitclock-pcb/rev3a/order/canary-F_Mask.gts",
+   "bytes": 11209,
+   "git_blob_sha": "3758944408e3823daafa009a56e0354f9bceb249",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "155b321e9ee07bf02ac7137a5a7273d961f891c2a9aef5649db5bcd51c46562e"
+  },
+  {
+   "path": "bitclock-pcb/rev3a/order/canary-F_Paste.gtp",
+   "bytes": 16141,
+   "git_blob_sha": "a3194234e6e36cd3397b5623a9e47dfce4e4bf5a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f4ba479a56b1a11cb4db92fd37094e7381dce21ab97781ab1e21293e2a8dc1d3"
+  },
+  {
+   "path": "bitclock-pcb/rev3a/order/canary-F_Silkscreen.gto",
+   "bytes": 137560,
+   "git_blob_sha": "8629da8412c37af7164dc591c50922f0534e3846",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "cc51094a5b1b67ee8b26c60b3c3e16e66549540fdddd74d775c860c5e3e3a26f"
+  },
+  {
+   "path": "bitclock-pcb/rev3a/order/canary-In1_Cu.g2",
+   "bytes": 101340,
+   "git_blob_sha": "9b24adc69e87ed78a7f5517e4ba9c0a0b4bf5725",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "236c475d6eee8db2f80629b4313fba494ffe69c2155c1df94c3ca0289ab07e9d"
+  },
+  {
+   "path": "bitclock-pcb/rev3a/order/canary-In2_Cu.g3",
+   "bytes": 170648,
+   "git_blob_sha": "52cd72926d9b96ffa070111d555041b18598374c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b66e53c178608efeff2d5674358e956f65e6da81c4c9a1c18f2b202da463efbb"
+  },
+  {
+   "path": "bitclock-pcb/rev3a/order/canary-NPTH-drl_map.gbr",
+   "bytes": 22985,
+   "git_blob_sha": "5daaadc4e77391844aa06f7eb7e8960e36c21bee",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7e701d5e9ede841635e808f6fbb77afcd22f30a114526b3f027877a2c8ed4e45"
+  },
+  {
+   "path": "bitclock-pcb/rev3a/order/canary-NPTH.drl",
+   "bytes": 363,
+   "git_blob_sha": "3e10cc5b24a4dea51671e6bbe7c6af3f7da53e83",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "30a8d6a5b2cf097ec71abf490176aa3de9c8fd7ff8bd7eecf928e11c04576198"
+  },
+  {
+   "path": "bitclock-pcb/rev3a/order/canary-PTH-drl_map.gbr",
+   "bytes": 78738,
+   "git_blob_sha": "22fe86e556ed620e649b97fa0f82b3efef700173",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ecb61c932763f33464691521aa3c8a4477d7a40bff47585ea08ce99f71f967b2"
+  },
+  {
+   "path": "bitclock-pcb/rev3a/order/canary-PTH.drl",
+   "bytes": 2966,
+   "git_blob_sha": "0d0924a94b338f199e9b5d675b96171ec0be757b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "43b0c97d23b1c5ad9a32bfd617f60a2b33b5ac0fe18319b4639f5a8226eb1e8b"
+  },
+  {
+   "path": "bitclock-pcb/rev3a/order/pip-jlcpcb.csv",
+   "bytes": 4158,
+   "git_blob_sha": "98f4b79dae8bdba644f04a175e696519ce0b2621",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "74515d674dc4c3171065e2e426771d493a4133a3b487e78baada62d3436a685f"
+  },
+  {
+   "path": "bitclock-pcb/rev3a/pcb.png",
+   "bytes": 1938884,
+   "git_blob_sha": "964ced48c85013065bd2a7244658aece30feef69",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6366e45a64845e5c4f43bf4447fdbb394a7e15c6cac457677b55b58ce587cbcc"
+  },
+  {
+   "path": "bitclock-web/.gitignore",
+   "bytes": 391,
+   "git_blob_sha": "fd3dbb571a12a1c3baf000db049e141c888d05a8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f37e7e1b90353a16ba7bec8979585311ee6d00311209391e5ab47162df4ca922"
+  },
+  {
+   "path": "bitclock-web/README.md",
+   "bytes": 1383,
+   "git_blob_sha": "c4033664f80d3cb9cb687fb5facbc82aedb302f6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "11994b30b08107f737b64953aa4b479368ec65db88adb6688708fcaa44bd3fdc"
+  },
+  {
+   "path": "bitclock-web/env.d.ts",
+   "bytes": 446,
+   "git_blob_sha": "bbe2e87d9b47d12827f32b6888771d3fb62e53e2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1354fa141e02fad4db21eaa2d546905e15553605f122f8d9e2ee0fcbbf514a54"
+  },
+  {
+   "path": "bitclock-web/eslint.config.mjs",
+   "bytes": 308,
+   "git_blob_sha": "07fc4239cf24c13af64bdf8151b7c5b9dd7d5028",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fc935e0971756cd42cc1f7b9cd353b3a1cd2c315abc5cba922b23c63cd13f197"
+  },
+  {
+   "path": "bitclock-web/next.config.mjs",
+   "bytes": 342,
+   "git_blob_sha": "94b7f6b44cfff8dcb8d9f21ffabf8557e68982b8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4a4e772d35781f8685e715cf6fe1badc91540798527072cce8c01c6ed3a95b90"
+  },
+  {
+   "path": "bitclock-web/package-lock.json",
+   "bytes": 306876,
+   "git_blob_sha": "5e1e84040d1802e5ad45892f3655a17723da3395",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e5500b4a4f2fffebef56281255d0cb1ce538c985a3d99ceafc9a2c8d4844da99"
+  },
+  {
+   "path": "bitclock-web/package.json",
+   "bytes": 1162,
+   "git_blob_sha": "2277fe1db36d8852883cb55d05cd761ddc016212",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "31a49d68fd6b1264340b0fa4102c1caa10b4d4a3a538ef91171ba6e1fd0fad0e"
+  },
+  {
+   "path": "bitclock-web/postcss.config.cjs",
+   "bytes": 343,
+   "git_blob_sha": "e817f567beaf097daf0c1eea934d4230ee6a6cfb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6ce1bec29b9d857ae4c7d166743a37df347cdd56ee2d70f857a32b8ed0a668d3"
+  },
+  {
+   "path": "bitclock-web/public/.well-known/apple-developer-merchantid-domain-association",
+   "bytes": 9095,
+   "git_blob_sha": "fa6bbc67e4cad80980cca517673e36be83319e17",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "64f69079a4488123086ca1e12916cf7382621d1b12e4a35ba84d91232dc3806e"
+  },
+  {
+   "path": "bitclock-web/public/favicon.ico",
+   "bytes": 318,
+   "git_blob_sha": "2d9477347216e1457b5fcf774e499d870ac37614",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4b6d3e3ef52ceabc945f4c8e4443f0596c289a623ebd9ca84cd5c885e91d92a9"
+  },
+  {
+   "path": "bitclock-web/public/videos/eink-fast.mp4",
+   "bytes": 254383,
+   "git_blob_sha": "119cce9106e521570ef4faa4b467d5509f4160bb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "954f329ec9869ab7550aebd4f825cb2a9d01b65945fb342e8765358817bd6113"
+  },
+  {
+   "path": "bitclock-web/public/videos/eink-full.mp4",
+   "bytes": 513637,
+   "git_blob_sha": "0979fd423926bd8efd72701c8dbfa867f104a08b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "483775a08b8ab23cf6a215be2906fd09c2bb5025ed7ff4cfbd9df797497c347a"
+  },
+  {
+   "path": "bitclock-web/public/videos/vscode-arduino.mp4",
+   "bytes": 844257,
+   "git_blob_sha": "b485389eef920f5f7b79a08f0e62b1afcdf5c169",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8cd610a390dfac18fcfcdf6b22a5fee9a5daed147ea268632bfabb19d0277f5f"
+  },
+  {
+   "path": "bitclock-web/public/videos/vscode-completion.mp4",
+   "bytes": 702154,
+   "git_blob_sha": "00d804349f5d5f424a6ded27900b85a8324c6047",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6f5aae430f577cbdfd1c2fa968b07c9db2a5774bf65bb2810fdcd8ba2ba0b2a4"
+  },
+  {
+   "path": "bitclock-web/public/videos/vscode-debug.mp4",
+   "bytes": 1717383,
+   "git_blob_sha": "4b0f56b47fa0363e797f2a369d351b4d232e0f51",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fbb51ee4ee9ccbcc1b1593f1ff5f37f22160613b65d21ae51de5dc39bada2ce5"
+  },
+  {
+   "path": "bitclock-web/src/app/(blog)/blog/README.md",
+   "bytes": 459,
+   "git_blob_sha": "c6b767317f0b2db4afee8be4a6a134f394f7d1a1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5e105e2951f44a391a89e9240da56f37e2438a9213d895c051e25f4b1d0dcb24"
+  },
+  {
+   "path": "bitclock-web/src/app/(blog)/blog/eink-lvgl/page.mdx",
+   "bytes": 2057,
+   "git_blob_sha": "18b93682cfb934536fabe46026e93f39f1a2d208",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "35538ea477cb8eaa4a40f6b9635500142a37d5ab252144451b6895613b0c1297"
+  },
+  {
+   "path": "bitclock-web/src/app/(blog)/blog/esp-idf-vscode/arduino-core.png",
+   "bytes": 100704,
+   "git_blob_sha": "6f8868b012fc2dd2443dd18258331c9979f9cc94",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9c563011ebdf9b94f85cc4467c506081e6c015b56f482e8ce7f0b08f128471d7"
+  },
+  {
+   "path": "bitclock-web/src/app/(blog)/blog/esp-idf-vscode/banner.png",
+   "bytes": 1426656,
+   "git_blob_sha": "6fc93b00bead237380290cf1ce555f9380a480dd",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d146f7e786a2f7b9150d1934311068f64f6198b3661004f8537d87ee33bd1d64"
+  },
+  {
+   "path": "bitclock-web/src/app/(blog)/blog/esp-idf-vscode/opengraph-image.jpg",
+   "bytes": 1375632,
+   "git_blob_sha": "c370ba103ad9f1ff82c86aeeb435520b0a78bbde",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3fbcea1e27ee7efbfb99f7cec70d98c5e59e7cadebf82008e7d5e0c56ce98931"
+  },
+  {
+   "path": "bitclock-web/src/app/(blog)/blog/esp-idf-vscode/page.mdx",
+   "bytes": 17875,
+   "git_blob_sha": "07322bb58643083a16356dfea294a44a998917c5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "bc07c8550484975f4a006cd3e677307811406f58116b1718d4d6e116487b8430"
+  },
+  {
+   "path": "bitclock-web/src/app/(blog)/blog/esp-idf-vscode/platformio.png",
+   "bytes": 300233,
+   "git_blob_sha": "8e4671113db29bc4477d61243cc91beb3ba6949d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9b15b14533cc1e881276a923d52b3598b7f965aac9aff3512c9a00553d27b8d0"
+  },
+  {
+   "path": "bitclock-web/src/app/(blog)/blog/esp-idf-vscode/twitter-image.jpg",
+   "bytes": 1375632,
+   "git_blob_sha": "c370ba103ad9f1ff82c86aeeb435520b0a78bbde",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3fbcea1e27ee7efbfb99f7cec70d98c5e59e7cadebf82008e7d5e0c56ce98931"
+  },
+  {
+   "path": "bitclock-web/src/app/(blog)/blog/get-bitclock.tsx",
+   "bytes": 478,
+   "git_blob_sha": "90f2ccaf4c6ac053ef1f62de8da16fcd5a0af234",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8077a791737e262aea554ae07358ef2b0f74813a3c50838ef90148daa982342d"
+  },
+  {
+   "path": "bitclock-web/src/app/(blog)/blog/inline-image.tsx",
+   "bytes": 932,
+   "git_blob_sha": "91af29e099ffb3083cb10c5003a4da802a2c5f9b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f24b40649bf8a042f271bc1af5f8c10e8d2bdccaa77edd54980a37509a337c3c"
+  },
+  {
+   "path": "bitclock-web/src/app/(blog)/blog/inline-video.tsx",
+   "bytes": 882,
+   "git_blob_sha": "1c349ebd12858dd712a51e569d3172cbb256e0ad",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "760dffd5df747b17a9ff9dc6d71755272a650458a880905aff1dad8cc59ef69e"
+  },
+  {
+   "path": "bitclock-web/src/app/(blog)/blog/layout.tsx",
+   "bytes": 449,
+   "git_blob_sha": "78d8fdda57a5c417b9655074a65d8fda191c0840",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2663c07dbc6e79dfa87e9c632350c06c6a1e9b6f17cc1b44ee14e8ff8f325188"
+  },
+  {
+   "path": "bitclock-web/src/app/(standard)/faq/page.mdx",
+   "bytes": 7292,
+   "git_blob_sha": "e678061991606285b8329437a7d4a869baaa88d0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2943cdbc95bd1d8bf353f1157a4a5007f2e12ad4bc31947b42b63fe5b45caca7"
+  },
+  {
+   "path": "bitclock-web/src/app/(standard)/layout.tsx",
+   "bytes": 448,
+   "git_blob_sha": "268961b8ae1e9121269b1f4815a2acb15e3fc5af",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6bdea69fb859123dad655f3cf0a1e82b974e4a75ec68eb44c02db8b18e43fb73"
+  },
+  {
+   "path": "bitclock-web/src/app/(standard)/order/page.tsx",
+   "bytes": 1791,
+   "git_blob_sha": "be6ae20033aef3d2e0f37ad48bbdc594c3d6f8b1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7b4963ae68ca0e7692733c96e1779afb28ff086e2749bdb413059fda057a96c6"
+  },
+  {
+   "path": "bitclock-web/src/app/(standard)/order/products.ts",
+   "bytes": 1265,
+   "git_blob_sha": "2908bdce3077698e39ddf03724416eb0ce5a5865",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7e7e4b496461cd97b16ad247a298ae0529c3d97aa846365fd8531fa48dd2da48"
+  },
+  {
+   "path": "bitclock-web/src/app/(standard)/order_cb/page.tsx",
+   "bytes": 3042,
+   "git_blob_sha": "c05a6f78652c9a226aa9dbf6e0afbb7c6c5e8da0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8ad26beb2f57b63da73f8744f87fa373b6619d799855d84eb37fd12471c4a4fd"
+  },
+  {
+   "path": "bitclock-web/src/app/(standard)/privacy/page.tsx",
+   "bytes": 19498,
+   "git_blob_sha": "0cdf7aeea33525c6db58597f70d990fa17d70f45",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e07246aac1f79388f3a8ea97639709ee81dd24584932c5dfd3ed6aed56b2c80f"
+  },
+  {
+   "path": "bitclock-web/src/app/(standard)/terms/page.tsx",
+   "bytes": 23593,
+   "git_blob_sha": "0e432e1f1681d48b7cdfabc8b399e209c2a93aeb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "02f40837e9cb98527b37dfb1214ae938662841a0c33567140e9b1634f6462a37"
+  },
+  {
+   "path": "bitclock-web/src/app/api/checkout_sessions/route.ts",
+   "bytes": 3242,
+   "git_blob_sha": "a5f8e8f01edbbe6cdfe91fb6aaae4975201b79bf",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "20949dab46dca4b75bc0dd6b6b329142f3b7ebd8ba8e6c7379e92564a4089f49"
+  },
+  {
+   "path": "bitclock-web/src/app/connect/app-selection-block.tsx",
+   "bytes": 1539,
+   "git_blob_sha": "ff04d3a6ee51a2637d6a2c6482a25824469ba7aa",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7f120b445adca12373d4351b797b968e295ed4378210a4bca8e6dd4a024afa0f"
+  },
+  {
+   "path": "bitclock-web/src/app/connect/aqi-block.tsx",
+   "bytes": 1713,
+   "git_blob_sha": "9ff06cdbdfee52b6c87c163dbd3949174780842a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fe85915cbc46268bdd4e292084f5a1232ac9989ab872d0ff0d58731b803e58b0"
+  },
+  {
+   "path": "bitclock-web/src/app/connect/ble-connection.ts",
+   "bytes": 175,
+   "git_blob_sha": "62ab157bb5ac92e493d849fd0a6ba909c5f1f67b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "055d1d318341a07269d6de6a1dd859bd37d00f4c84766acef036f52f3535bfa6"
+  },
+  {
+   "path": "bitclock-web/src/app/connect/climate-block.tsx",
+   "bytes": 1570,
+   "git_blob_sha": "91208f4c2463359a4c7b95adbcf748abfafda7ef",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e84858e7bd2d85071b01fe19001668c85b9045f8e0d30591f0c4f41459a56b93"
+  },
+  {
+   "path": "bitclock-web/src/app/connect/clock-block.tsx",
+   "bytes": 2727,
+   "git_blob_sha": "e44b768376fa649913943cdb44ca0de4702d1675",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "697c54522acb141a66feaac8303c6893d72c840f90c28e0929247472a0a6f7dc"
+  },
+  {
+   "path": "bitclock-web/src/app/connect/firmware-block.tsx",
+   "bytes": 4151,
+   "git_blob_sha": "cfb517efa7a2bf985a29fb0ba9cd44e350e5a182",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "17bc243d4c87b1d46fdeb1d5c82fb86f2046443a5e5144f4003b25851a8854bd"
+  },
+  {
+   "path": "bitclock-web/src/app/connect/page.tsx",
+   "bytes": 8908,
+   "git_blob_sha": "b366b581c3c359418759147088f0d08b1ebb20c0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2f237dc17d2454238aae6953b2ff164d107ef7939f4d326e82ea1edb04f5988e"
+  },
+  {
+   "path": "bitclock-web/src/app/connect/weather-block.tsx",
+   "bytes": 2834,
+   "git_blob_sha": "f1ff2265585e52a1bc57884d78162705a8e99bdd",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f1dc251ac76ac2794c6a0946f93d75b4e42c2b90f33a958d9eeaf36bc4cf3f99"
+  },
+  {
+   "path": "bitclock-web/src/app/connect/wifi-block.tsx",
+   "bytes": 2300,
+   "git_blob_sha": "d0158f265f74a5aefbff59ea55bf44a105833a89",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "614cdf0f810a5db4ec33d04f616e3fb6697dc6dfafa8a276f5cac201618446f9"
+  },
+  {
+   "path": "bitclock-web/src/app/img/3d-print.jpg",
+   "bytes": 1689078,
+   "git_blob_sha": "df865d24a9fa2ff8b3242665351f447eece09f65",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a98cde23692011e02539a7c8cfedfa9fe9c1cf6ce27610b813a08610282a3ab3"
+  },
+  {
+   "path": "bitclock-web/src/app/img/bitclock-black.jpg",
+   "bytes": 1875083,
+   "git_blob_sha": "2d1b7ce9dfc8733eb5f2568026486b8591d60e4f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "35cabbb0ffff69b117e4fe51adf354c830803a5a4af02f3be8c81e103b3c2e36"
+  },
+  {
+   "path": "bitclock-web/src/app/img/bitclock-white.jpg",
+   "bytes": 1996928,
+   "git_blob_sha": "7c0062d3fd29db7f4227f67d3c131ac246cc7d8e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ea816ab26a4792275c03e63b0886c4cd7ac63c59615c05d07405b598e4a77f0d"
+  },
+  {
+   "path": "bitclock-web/src/app/img/bitclock.jpg",
+   "bytes": 1531935,
+   "git_blob_sha": "699737dbbbfbbeee20bbc5503fd93d69a6d1ee6f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "235648b04d3c62b4ae7f25fd8e32843a95556c975550aacd0e399404a1bdb2eb"
+  },
+  {
+   "path": "bitclock-web/src/app/img/configurator.png",
+   "bytes": 99015,
+   "git_blob_sha": "737a58f9d817447ce04be0a3d0e6f5eeab44d74a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3a3bc7b678845180c73da54f90cd79975b18082be82bd4cd2f1d6ed9640d9bda"
+  },
+  {
+   "path": "bitclock-web/src/app/img/pcb.jpg",
+   "bytes": 1375632,
+   "git_blob_sha": "c370ba103ad9f1ff82c86aeeb435520b0a78bbde",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3fbcea1e27ee7efbfb99f7cec70d98c5e59e7cadebf82008e7d5e0c56ce98931"
+  },
+  {
+   "path": "bitclock-web/src/app/img/slicer.png",
+   "bytes": 1334727,
+   "git_blob_sha": "eee185c1cc074f23f33177d36b5688e744ad5f4f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a6211dd684ca915f2868ad548417b8708897f0f31a1558c059ad7eef9c01b20e"
+  },
+  {
+   "path": "bitclock-web/src/app/layout.tsx",
+   "bytes": 2531,
+   "git_blob_sha": "0a781151b607d48eb4833dc663b42171e1cf7867",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a7e46b55bdcf77b55a41992d0517755160689dd87118a9c00474a1abafcb515f"
+  },
+  {
+   "path": "bitclock-web/src/app/logo.tsx",
+   "bytes": 899,
+   "git_blob_sha": "75ed4def6838a78d6a3affd8c73c43fefe78fa68",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "feb77eaed7f958b9ffcde82fc6ceba19fa1d2234d5aaee0c79a6a45dcdad0b21"
+  },
+  {
+   "path": "bitclock-web/src/app/page.tsx",
+   "bytes": 13687,
+   "git_blob_sha": "d4048ba7d91b71aed5adef2af8032c0437906099",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b14f41f1e8737838685b33ddd03c9554a7e17e4552109c42a9a9676e283e80a8"
+  },
+  {
+   "path": "bitclock-web/src/libs/client-link.tsx",
+   "bytes": 168,
+   "git_blob_sha": "9a364330ed2c3c6702c09f6ce8fda0b7b98bcd5c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fe8c0ca6b681cf51f7efb7a7c0f07b5b426a5aafb549f65342163cc500bc99ac"
+  },
+  {
+   "path": "bitclock-web/src/libs/gatt.ts",
+   "bytes": 2173,
+   "git_blob_sha": "ef5caa50d44a6191d84f6ccaaed75d0ba47c8cd4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7c7e9389c803e393738b60d4f8a4b2e0ecad0183bf8967fde57afa8d244da586"
+  },
+  {
+   "path": "bitclock-web/src/libs/tz.ts",
+   "bytes": 17965,
+   "git_blob_sha": "7088ab5ea99dd520c764fb415b55f85f6438143f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f9071cd59ce8d2a380a697a8a69e3381d1755fedd2bed300431120867c7f700f"
+  },
+  {
+   "path": "bitclock-web/src/libs/util.ts",
+   "bytes": 214,
+   "git_blob_sha": "5ebca50d988dfc25f2371fba56ec6359c3593b6c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4c1046cda3029ab937310d68a85bf199f1e31e97ffade4e69f1b03fbadee041c"
+  },
+  {
+   "path": "bitclock-web/src/libs/weather.ts",
+   "bytes": 353,
+   "git_blob_sha": "1929cad2f40a92b15782ec21eae64f2a6a1009ec",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "70ad59615a9ecb6504950a4e4e41c78ebc5df9ff511e4a32879a80f541ff9ed0"
+  },
+  {
+   "path": "bitclock-web/src/mdx-components.tsx",
+   "bytes": 1504,
+   "git_blob_sha": "a76eecda7fcbe42c80e0d2cae53bc84b4b39bd17",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ba9ae3361b8ca3e66a6d840917ebc3d583797d9ca777523ac6e657c09a2598a0"
+  },
+  {
+   "path": "bitclock-web/tsconfig.json",
+   "bytes": 739,
+   "git_blob_sha": "a3bd0a32b6037c40ba62d36ae8fdb37457a99d90",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1a554aaa2c88113dcf136f555f6145552d50c0bcfbf5c9eeee430ecca99b589c"
+  },
+  {
+   "path": "scripts/gen_uuid.py",
+   "bytes": 477,
+   "git_blob_sha": "5ad8c6a93bec378a64f15cb3d35bdcf509461e06",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "384946e5dc4e0a32984fe60ea0f4ff188d2115ffecbdebbcad1df22a7edc52dc"
+  }
+ ],
+ "all_blob_match": true,
+ "lfs_pointers": [],
+ "symlinks_not_mirrored": [
+  "bitclock-fw/target-rev1-esp32c3/.vscode",
+  "bitclock-fw/target-rev1-esp32c3/components",
+  "bitclock-fw/target-rev1-esp32c3/main",
+  "bitclock-fw/target-rev1-esp32c3/partitions.csv",
+  "bitclock-fw/target-rev1-esp32c3/sdkconfig.defaults",
+  "bitclock-fw/target-rev2-esp32s3/README.md",
+  "bitclock-fw/target-rev2-esp32s3/components",
+  "bitclock-fw/target-rev2-esp32s3/main",
+  "bitclock-fw/target-rev2-esp32s3/partitions.csv",
+  "bitclock-fw/target-rev2-esp32s3/sdkconfig.defaults",
+  "bitclock-fw/target-seeed-esp32s3/.vscode",
+  "bitclock-fw/target-seeed-esp32s3/components",
+  "bitclock-fw/target-seeed-esp32s3/main",
+  "bitclock-fw/target-seeed-esp32s3/partitions.csv",
+  "bitclock-fw/target-seeed-esp32s3/sdkconfig.defaults"
+ ]
+}
