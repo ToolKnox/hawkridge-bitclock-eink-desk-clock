@@ -101,6 +101,7 @@ Time, weather and the indoor air readings: CO2 in ppm from the SCD40, the SGP41 
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-bitclock-eink-desk-clock/bill-of-material.html) - click straight through to each part.
 - [Bill of Material (PDF)](docs/bitclock%20E-Ink%20Desk%20Clock%20and%20Air%20Monitor%20%28ESP32-S3%29%20-%20remix%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/bitclock%20E-Ink%20Desk%20Clock%20and%20Air%20Monitor%20%28ESP32-S3%29%20-%20remix%20-%20Build%20Guide.pdf)
 
